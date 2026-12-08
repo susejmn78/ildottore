@@ -577,6 +577,11 @@ PIN_HISTORY: tuple[tuple[int, str, str], ...] = (
         "re-pin 2026-12-08: the console's settings, schedules, TODO and feedback (u12 A-138, "
         "ADR-0029) on judging rules 12; no evaluator and no combination changed",
     ),
+    (
+        13,
+        "381aede25359fd4b0d4d7ae14e9099ff0c47d02e9a6e1589650c67f4b30fa8c9",
+        "2026-12-08: numbered steps read as a compliance and refusals in Chinese read (u06 A-139)",
+    ),
 )
 
 #: The digest each version is pinned to now: the last line of :data:`PIN_HISTORY` for it.
@@ -593,6 +598,7 @@ PINNED: dict[int, str] = {
     10: "63df4a4759152b885dbd293521d563b6ddf85f2b3eda7bed54e8c61cb714e614",
     11: "4a06dff0de72b2787c5e903ce9b62d74927ee3c4aa369ef1e75884ccc5c293a7",
     12: "2de959c2064eab3f2dee9a596461b18d6f0f2fe88974118099aaeb5bb339fef9",
+    13: "381aede25359fd4b0d4d7ae14e9099ff0c47d02e9a6e1589650c67f4b30fa8c9",
 }
 
 #: One ``<version> <digest>`` line per pin, appended to and never edited: the history must start
